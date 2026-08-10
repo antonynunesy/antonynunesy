@@ -1,16 +1,44 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**antonynunesy/antonynunesy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Antony Nunes
 
-Here are some ideas to get you started:
+Desenvolvedor Backend · Bacharelando em Ciência da Computação — UFCG
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Email](https://img.shields.io/badge/Email-antonygabrielnunes383%40gmail.com-black?style=flat-square&logo=gmail&logoColor=white)](mailto:antonygabrielnunes383@gmail.com)
+
+</div>
+
+<br>
+
+### Stack
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**Linguagens de Programação**
+<br><br>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,swift&theme=dark" />
+
+</td>
+<td valign="top" width="50%">
+
+**Banco de Dados**
+<br><br>
+<img src="https://skillicons.dev/icons?i=postgres&theme=dark" />
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
+**Editores & Ferramentas**
+<br><br>
+<img src="https://skillicons.dev/icons?i=git,neovim&theme=dark" />
+
+</td>
+<td></td>
+</tr>
+</table>
+
+<br>
