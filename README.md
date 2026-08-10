@@ -14,30 +14,27 @@ Desenvolvedor Backend · Bacharelando em Ciência da Computação — UFCG
 
 <table>
 <tr>
-<td valign="top" width="50%">
+<td valign="top" width="33%">
 
 **Linguagens de Programação**
 <br><br>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,swift&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,java,python,swift&theme=dark" />
 
 </td>
-<td valign="top" width="50%">
+<td valign="top" width="33%">
 
 **Banco de Dados**
 <br><br>
 <img src="https://skillicons.dev/icons?i=postgres&theme=dark" />
 
 </td>
-</tr>
-<tr>
-<td valign="top" width="50%">
+<td valign="top" width="33%">
 
 **Editores & Ferramentas**
 <br><br>
 <img src="https://skillicons.dev/icons?i=git,neovim&theme=dark" />
 
 </td>
-<td></td>
 </tr>
 </table>
 
