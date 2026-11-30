@@ -5,6 +5,8 @@
 Desenvolvedor Backend · Bacharelando em Ciência da Computação — UFCG
 
 [![Email](https://img.shields.io/badge/Email-antonygabrielnunes383%40gmail.com-black?style=flat-square&logo=gmail&logoColor=white)](mailto:antonygabrielnunes383@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Antony_Nunes-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/antony-nunes-068684349/)
+
 
 </div>
 
